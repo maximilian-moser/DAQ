@@ -1,0 +1,31 @@
+channels:
+- device: DAQ970A
+  number: 201
+  purpose: RepumperErrorSignal
+- device: DAQ970A
+  number: 202
+  purpose: MasterErrorSignal
+- device: DAQ970A
+  number: 203
+  purpose: CoolingPower
+- device: DAQ970A
+  number: 205
+  purpose: BXMagnetometer
+- device: DAQ970A
+  number: 206
+  purpose: BYMagnetometer
+- device: DAQ970A
+  number: 207
+  purpose: BZMagnetometer
+- device: DAQ970A
+  number: 208
+  purpose: MasterPower
+- device: DAQ970A
+  number: 209
+  purpose: RepumperPower
+integration_time_in_PLC: 0.01
+measurement_range: 100V #AUTO can be buggy
+rounds: -1
+store_influx: true
+triggers: 1000
+unix_time: true

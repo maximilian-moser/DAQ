@@ -1,0 +1,543 @@
+2025-12-16 15:05:28,837 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:05:48,842 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:06:07,129 - INFO - Program manually stopped with Ctrl+C.
+2025-12-16 15:06:14,617 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:07:14,418 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:07:30,802 - INFO - Program manually stopped with Ctrl+C.
+2025-12-16 15:07:34,424 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:08:09,619 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:08:19,881 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_INV_PROT (-1073807239): The protocol specified is invalid.
+2025-12-16 15:08:29,884 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_INV_PROT (-1073807239): The protocol specified is invalid.
+2025-12-16 15:08:39,886 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_INV_PROT (-1073807239): The protocol specified is invalid.
+2025-12-16 15:08:49,887 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_INV_PROT (-1073807239): The protocol specified is invalid.
+2025-12-16 15:08:59,889 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_INV_PROT (-1073807239): The protocol specified is invalid.
+2025-12-16 15:09:09,890 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_INV_PROT (-1073807239): The protocol specified is invalid.
+2025-12-16 15:09:19,892 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_INV_PROT (-1073807239): The protocol specified is invalid.
+2025-12-16 15:09:23,457 - INFO - Program manually stopped with Ctrl+C.
+2025-12-16 15:10:31,165 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:10:51,173 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:11:11,176 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:11:31,207 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:11:51,211 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:12:11,713 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:12:30,874 - INFO - Program manually stopped with Ctrl+C.
+2025-12-16 15:12:31,720 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:16:06,582 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:24:49,472 - INFO - Program manually stopped with Ctrl+C.
+2025-12-16 15:25:36,465 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:25:52,210 - INFO - Program manually stopped with Ctrl+C.
+2025-12-16 15:25:56,971 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:27:11,932 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:27:30,362 - INFO - Program manually stopped with Ctrl+C.
+2025-12-16 15:27:32,441 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 49, in measuring
+    v34970A_2.write("INIT")
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 213, in write
+    count = self.write_raw(message.encode(enco))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 173, in write_raw
+    return self.visalib.write(self.session, message)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2798, in write
+    ret = library.viWrite(session, data, len(data), byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:29:17,928 - ERROR - Error measuring/fetching data.
+Traceback (most recent call last):
+  File "C:\Users\BEC_analysis\repo\DAQ.py", line 50, in measuring
+    data = v34970A_2.query("FETC?")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 690, in query
+    return self.read()
+           ^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 519, in read
+    message = self._read_raw().decode(enco)
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\resources\messagebased.py", line 473, in _read_raw
+    chunk, status = self.visalib.read(self.session, size)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\functions.py", line 2339, in read
+    ret = library.viRead(session, buffer, count, byref(return_count))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\ctwrapper\highlevel.py", line 227, in _return_handler
+    return self.handle_return_value(session, ret_value)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BEC_analysis\anaconda3\Lib\site-packages\pyvisa\highlevel.py", line 252, in handle_return_value
+    raise errors.VisaIOError(rv)
+pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+2025-12-16 15:29:21,034 - INFO - Program manually stopped with Ctrl+C.
+2025-12-16 15:58:33,364 - INFO - Program manually stopped with Ctrl+C.
