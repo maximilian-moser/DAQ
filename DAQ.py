@@ -181,8 +181,8 @@ if __name__ == "__main__":
         main()
 
     except KeyboardInterrupt:
-        print("Program stopped by user.")
-        logging.info("Program manually stopped with Ctrl+C.")
+        print("Program stopped by user. Please wait.")
+        logging.info("Program manually stopped with Ctrl+C. Please wait.")
         stop_event.set()
 
     finally:

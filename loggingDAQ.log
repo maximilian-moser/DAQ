@@ -541,3 +541,6 @@ Traceback (most recent call last):
 pyvisa.errors.VisaIOError: VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
 2025-12-16 15:29:21,034 - INFO - Program manually stopped with Ctrl+C.
 2025-12-16 15:58:33,364 - INFO - Program manually stopped with Ctrl+C.
+2026-01-09 14:51:38,115 - INFO - Program manually stopped with Ctrl+C.
+2026-01-09 14:54:16,106 - INFO - Program manually stopped with Ctrl+C. Please wait.
+2026-01-14 11:30:28,312 - INFO - Program manually stopped with Ctrl+C. Please wait.

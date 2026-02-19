@@ -9,6 +9,9 @@ channels:
   number: 203
   purpose: CoolingPower
 - device: DAQ970A
+  number: 204
+  purpose: test204
+- device: DAQ970A
   number: 205
   purpose: BXMagnetometer
 - device: DAQ970A
@@ -23,6 +26,9 @@ channels:
 - device: DAQ970A
   number: 209
   purpose: RepumperPower
+- device: DAQ970A
+  number: 210
+  purpose: Photodiode
 integration_time_in_PLC: 0.01
 measurement_range: 100V #AUTO can be buggy
 rounds: -1
